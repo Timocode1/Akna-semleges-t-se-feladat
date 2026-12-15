@@ -1,4 +1,0 @@
-if (be == "exit")
-{
-    return;
-}
