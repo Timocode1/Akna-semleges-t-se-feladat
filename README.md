@@ -1,1 +1,1 @@
-# Akna-semleges-t-se-feladat
+# Akna semlegesítése feladat
